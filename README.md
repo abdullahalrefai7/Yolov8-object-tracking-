@@ -55,3 +55,8 @@ The project uses the pretrained YOLOv8 Nano model (`yolov8n.pt`).
 ## References
 - [Ultralytics YOLO Documentation](https://docs.ultralytics.com/)
 - [OpenCV Documentation](https://docs.opencv.org/)
+## Demo
+
+Watch the project in action:
+
+https://github.com/abdullahalrefai7/Yolov8-object-tracking-/raw/refs/heads/main/assets/demo.mp4
