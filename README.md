@@ -1,6 +1,8 @@
 # YOLOv8 Object Tracking
 
-**GitHub Repository:** [Yolov8-object-tracking-](https://github.com/user-attachments/assets/b3f998b9-9316-4677-902c-aed1d6d846ba)
+## Prediction Video
+
+[Watch Prediction Video](https://github.com/user-attachments/assets/b3f998b9-9316-4677-902c-aed1d6d846ba)
 
 ## Project Description
 
