@@ -1,9 +1,5 @@
 # YOLOv8 Object Tracking
 
-## Prediction Video
-
-[Watch Prediction Video](https://github.com/user-attachments/assets/b3f998b9-9316-4677-902c-aed1d6d846ba)
-
 ## Project Description
 
 This project uses YOLOv8 and OpenCV to perform object detection and tracking on video files.
