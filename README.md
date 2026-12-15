@@ -59,4 +59,4 @@ The project uses the pretrained YOLOv8 Nano model (`yolov8n.pt`).
 
 Watch the project in action:
 
-https://github.com/abdullahalrefai7/Yolov8-object-tracking-/raw/refs/heads/main/assets/demo.mp4
+https://github.com/abdullahalrefai7/Yolov8-object-tracking-/raw/refs/heads/main/demo.mp4
